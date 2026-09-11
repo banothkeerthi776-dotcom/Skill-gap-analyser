@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<!-- saved from url=(0061)file:///C:/Users/banot/OneDrive/Desktop/lokesh/prototype.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillGap AI</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #f4f6fb;
+            color: #222;
+        }
+
+        header {
+            background: #4f46e5;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        input, select, button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: #4f46e5;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #3730a3;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            padding: 8px 14px;
+            background: #e0e7ff;
+            color: #3730a3;
+            border-radius: 20px;
+        }
+
+        .missing {
+            background: #fee2e2;
+            color: #b91c1c;
+        }
+
+        .roadmap {
+            border-left: 4px solid #4f46e5;
+            padding-left: 20px;
+        }
+
+        .step {
+            background: #f8fafc;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+        }
+
+        #result {
+            display: none;
+        }
+
+        .progress {
+            background: #ddd;
+            height: 12px;
+            border-radius: 10px;
+            margin-top: 5px;
+        }
+
+        .progress-bar {
+            height: 100%;
+            background: #4f46e5;
+            border-radius: 10px;
+        }
+    </style>
+
+
+
+
+<header>
+    <h1>🚀 SkillGap AI</h1>
+    <p>Find your skill gaps. Build your career.</p>
+</header>
+
+<div class="container">
+
+    <!-- Upload Section -->
+    <div class="card">
+        <h2>📄 Upload Your Resume</h2>
+
+        <input type="file" id="resume" accept=".pdf,.doc,.docx">
+
+        <label><b>Target Job Role</b></label>
+
+        <select id="jobRole">
+            <option value="java">Java Developer</option>
+            <option value="web">Web Developer</option>
+            <option value="data">Data Analyst</option>
+        </select>
+
+        <button onclick="analyzeResume()">🔍 Analyze Resume</button>
+    </div>
+
+
+    <!-- Results -->
+    <div id="result">
+
+        <div class="card">
+            <h2>📊 Resume Analysis</h2>
+
+            <p><b>Skills detected from your resume:</b></p>
+
+            <div class="skills">
+                <span class="skill">Java</span>
+                <span class="skill">SQL</span>
+                <span class="skill">HTML</span>
+                <span class="skill">CSS</span>
+                <span class="skill">OOP</span>
+            </div>
+        </div>
+
+
+        <div class="card">
+            <h2>🎯 Skill Gap Analysis</h2>
+
+            <p><b>Skills you already have:</b></p>
+
+            <div class="skills">
+                <span class="skill">Java</span>
+                <span class="skill">SQL</span>
+            </div>
+
+            <br>
+
+            <p><b>Skills you need to improve:</b></p>
+
+            <div class="skills">
+            …
+    
+
+</div></div></div></div></body></html>
